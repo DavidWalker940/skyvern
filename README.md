@@ -60,3 +60,4 @@ Name every task clearly and enable screenshot logging from the first run, becaus
 Skyvern is developed by Skyvern AI. Windows, GitHub, and any other product names mentioned are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the Skyvern project.
 
 <!-- m:ee6f9b662f -->
+
